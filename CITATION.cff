@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or derived tables, please cite this repository and the accompanying manuscript."
+title: "Reproducibility package: Satellite surface observations and constant-depth bathymetry in the Ganges–Padma and Mahananda, Bangladesh"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: Hossain
+    given-names: Md. Sabir
+    orcid: "https://orcid.org/0009-0001-3113-4867"
+    affiliation: "Department of Civil Engineering, Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204, Bangladesh"
+  - family-names: Hossain
+    given-names: Md. Shihab
+    orcid: "https://orcid.org/0009-0009-5516-6853"
+    affiliation: "Department of Civil Engineering, Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204, Bangladesh"
+keywords:
+  - river bathymetry
+  - SWOT
+  - submerged depth
+  - sand-bed rivers
+  - spatial cross-validation
+  - Ganges-Padma
+  - Mahananda

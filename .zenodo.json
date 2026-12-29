@@ -1,0 +1,28 @@
+{
+  "title": "Reproducibility package: Can satellite surface observations improve on constant-depth bathymetry in turbid sand-bed rivers? Evidence from the Ganges\u2013Padma and Mahananda, Bangladesh",
+  "upload_type": "software",
+  "description": "Analysis scripts, nested tuning tables, spatial cross-validation diagnostics, aggregated supplementary data (Tables 1\u20136 and S1\u2013S25), and 300-dpi manuscript figures accompanying the RSASE manuscript. Raw BWDB/CEGIS survey and gauge records are excluded under agency data-sharing agreements.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Hossain, Md. Sabir",
+      "affiliation": "Department of Civil Engineering, Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204, Bangladesh",
+      "orcid": "0009-0001-3113-4867"
+    },
+    {
+      "name": "Hossain, Md. Shihab",
+      "affiliation": "Department of Civil Engineering, Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204, Bangladesh",
+      "orcid": "0009-0009-5516-6853"
+    }
+  ],
+  "keywords": [
+    "river bathymetry",
+    "SWOT",
+    "submerged depth",
+    "sand-bed rivers",
+    "spatial cross-validation",
+    "Ganges-Padma",
+    "Mahananda",
+    "Bangladesh"
+  ]
+}

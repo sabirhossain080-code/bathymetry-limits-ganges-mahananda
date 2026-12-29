@@ -1,0 +1,19 @@
+# Restricted raw survey and hydrometric files (NEVER COMMIT)
+*survey*
+*BWDB*
+*CEGIS*
+*raw*
+*oof*predictions*.csv
+*lg_transfer_predictions*.csv
+*.gpkg
+*.shp
+*.dbf
+*.prj
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.DS_Store
+*.log

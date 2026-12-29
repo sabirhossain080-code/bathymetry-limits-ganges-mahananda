@@ -1,0 +1,383 @@
+{
+ "dual|fixed42": {},
+ "dual|fixed41": {},
+ "dual|tuned41": {
+  "Mahananda_B1": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 2.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 2.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B5": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B4": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  }
+ },
+ "dual|dry_fixed": {},
+ "dual|dry_tuned": {
+  "Mahananda_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  }
+ },
+ "swot|fixed42": {},
+ "swot|fixed41": {},
+ "swot|tuned41": {
+  "Mahananda_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B5": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B1": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B2": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B4": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  }
+ },
+ "swot|dry_fixed": {},
+ "swot|dry_tuned": {
+  "Mahananda_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B4": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 2.0,
+   "n_estimators": 220
+  },
+  "Upper_Ganges_Padma_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 2.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 2.0,
+   "n_estimators": 220
+  },
+  "Upper_Ganges_Padma_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  }
+ },
+ "all|fixed42": {},
+ "all|fixed41": {},
+ "all|tuned41": {
+  "Mahananda_B1": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B5": {
+   "num_leaves": 31,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B1": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B2": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B4": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B5": {
+   "num_leaves": 15,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  }
+ },
+ "all|dry_fixed": {},
+ "all|dry_tuned": {
+  "Mahananda_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 2.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Mahananda_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 220
+  },
+  "Mahananda_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 40,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B1": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B2": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B3": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 20.0,
+   "n_estimators": 60
+  },
+  "Upper_Ganges_Padma_B4": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 2.0,
+   "n_estimators": 220
+  },
+  "Upper_Ganges_Padma_B5": {
+   "num_leaves": 4,
+   "min_child_samples": 10,
+   "reg_lambda": 2.0,
+   "n_estimators": 60
+  }
+ }
+}
